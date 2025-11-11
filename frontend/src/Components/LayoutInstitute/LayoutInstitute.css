@@ -1,0 +1,10 @@
+.mainCont {
+    width: 100% !important;
+  }
+
+@media (min-width: 769px) {
+    /* Styles for devices 769px and above */
+    .mainCont {
+      width: 79% !important;
+    }
+  }

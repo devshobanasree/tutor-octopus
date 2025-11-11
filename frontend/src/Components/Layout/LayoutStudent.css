@@ -1,0 +1,20 @@
+.sidenav{
+    overflow-y: auto !important;
+
+}
+
+.mainDashboard{
+    height: calc(100vh - 98px);
+    margin-top: 98px;
+  overflow-y: hidden;
+}
+
+.sidenav::-webkit-scrollbar {
+    display: none;
+  }
+
+  /* @media (min-width: 769px) {
+    .d-md-block {
+        display: block !important;
+    }
+} */

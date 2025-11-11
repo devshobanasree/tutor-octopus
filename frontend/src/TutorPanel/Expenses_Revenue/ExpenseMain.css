@@ -1,0 +1,87 @@
+/* Common styles for both tabs */
+button#controlled-tab-example-tab-home,
+button#controlled-tab-example-tab-calender,
+button#controlled-tab-example-tab-chart,
+button#controlled-tab-example-tab-transaction,
+button#controlled-tab-example-tab-settings{
+  border: none;
+  color: rgba(17, 119, 254, 1);
+  font-size: 19px;
+  font-weight: 500;
+  padding: 0px;
+  margin: 0px 10px;
+  border-bottom: 2px solid white; /* Set default border color */
+  background-color: transparent;
+}
+
+/* Styles for active tab */
+button#controlled-tab-example-tab-home[aria-selected="true"],
+button#controlled-tab-example-tab-calender[aria-selected="true"],
+button#controlled-tab-example-tab-chart[aria-selected="true"],
+button#controlled-tab-example-tab-transaction[aria-selected="true"],
+button#controlled-tab-example-tab-settings[aria-selected="true"]
+ {
+  border-bottom-color: rgba(17, 119, 254, 1); /* Set border color to blue when active */
+}
+
+/* Styles for when the tab is hovered */
+button#controlled-tab-example-tab-home:hover,
+button#controlled-tab-example-tab-calender:hover
+button#controlled-tab-example-tab-chart:hover
+button#controlled-tab-example-tab-transaction:hover
+button#controlled-tab-example-tab-settings:hover
+
+ {
+  border-bottom-color: rgba(17, 119, 254, 1); /* Set border color to blue when hovered */
+  color: rgb(157, 184, 219);
+}
+
+
+
+
+
+ul#controlled-tab-example {
+    border: none;
+    color: rgb(116, 172, 250);
+}
+
+
+
+.react-calendar {
+    width: 900px !important;
+    height: 100% !important;
+  }
+  
+  .calender-body {
+    background-color: #e7f3f8 !important;
+  }
+  
+  .react-calendar__tile--active {
+    background-color: #fbbc13 !important;
+  }
+  
+  .today {
+    border: 2px solid #1f1b13 !important;
+  }
+  
+  .react-calendar_month-viewdays_day {
+    margin: 12px !important;
+  }
+  
+  .react-calendar__tile--active:enabled:hover {
+    background-color: #fbbc13 !important;
+  }
+  
+  .react-calendar__month-view__days__day--weekend {
+    color: #1f1b13 !important;
+  }
+  
+  .react-calendar__tile--now {
+    background-color: transparent !important;
+  }
+  
+  .react-calendar__month-view__days__day--neighboringMonth {
+    visibility: hidden;
+  }
+
+

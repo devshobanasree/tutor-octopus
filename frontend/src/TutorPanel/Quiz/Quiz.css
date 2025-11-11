@@ -1,0 +1,194 @@
+/* Common styles for both tabs */
+button#controlled-tab-example-tab-home,
+button#controlled-tab-example-tab-batch {
+  border: none;
+  color: rgba(17, 119, 254, 1);
+  font-size: 19px;
+  font-weight: 500;
+  padding: 0px;
+  margin: 0px 10px;
+  border-bottom: 2px solid white; /* Set default border color */
+  background-color: transparent;
+}
+
+/* Styles for active tab */
+button#controlled-tab-example-tab-home[aria-selected="true"],
+button#controlled-tab-example-tab-batch[aria-selected="true"] {
+  border-bottom-color: rgba(17, 119, 254, 1); /* Set border color to blue when active */
+}
+
+/* Styles for when the tab is hovered */
+button#controlled-tab-example-tab-home:hover,
+button#controlled-tab-example-tab-batch:hover {
+  border-bottom-color: rgba(17, 119, 254, 1); /* Set border color to blue when hovered */
+  color: rgb(157, 184, 219);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.addnewcard89 {
+  box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 50px;
+  margin: 30px 0px 0px 0px;
+  padding: 0px 10px 10px 100px;
+  margin: 0px 100px 0px 100px;
+  border: none;
+  border-radius: 20px;
+}
+
+.menu7h {
+  width: 100%;
+  display: grid;
+  /* Define Auto Row size */
+
+  /*Define our columns */
+  grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+}
+
+.artcal5 {
+  padding: 0px;
+  color: #000000;
+}
+
+.Quiz4 {
+  width: 50%;
+  height: 50%;
+}
+
+.button-container {
+  display: flex;
+  justify-content: space-between; /* Buttons will be evenly spaced */
+}
+
+.button {
+  color: white;
+  background-color: green; /* Adjust color as needed */
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.question-form {
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.question-heading {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.option-container {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.option-label {
+  margin-right: 10px;
+}
+
+.option-input {
+  flex: 1;
+}
+
+.option-text {
+  width: 100%;
+}
+
+.option-checkbox {
+  margin-left: 10px;
+}
+
+.checkbox-input {
+  margin-right: 5px;
+}
+
+.quiz-card {
+  background-color: #1177fe;
+  color: white;
+}
+
+/* Media query for small screens */
+@media screen and (max-width: 768px) {
+  .button-container {
+    flex-direction: column; /* Buttons will be displayed in a column */
+    align-items: center; /* Buttons will be centered horizontally */
+  }
+}
+
+@media (max-width: 480px) {
+  .addnewcard89 {
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 50px;
+    margin: 30px 0px 0px 0px;
+    padding: 0px 10px 10px 20px !important;
+    margin: 0px 0px 0px 0px !important ;
+    border: none;
+    border-radius: 20px;
+  }
+  .Quiz4 {
+    /* margin-top: 0px !important; */
+    /* width: 50% !important; */
+  }
+
+  .addnewcard89.card {
+    margin: 140px 10px 0px 10px !important;
+  }
+
+  .menu7h {
+    width: 100%;
+    display: grid !important;
+    /* Define Auto Row size */
+
+    /*Define our columns */
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)) !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .addnewcard89.card {
+    margin: 140px 10px 0px 10px !important;
+  }
+  .addnewcard89 {
+    box-shadow: rgba(0, 0, 0, 0.1) 0px 10px 50px;
+    margin: 0px 0px 0px 0px !important;
+    padding: 0px 10px 10px 20px !important;
+    margin: 0px 0px 0px 0px !important ;
+    border: none;
+    border-radius: 20px;
+  }
+  .Quiz4 {
+    margin-top: 0px !important;
+    width: 100%;
+  }
+
+  .menu7h {
+    width: 100%;
+    display: grid !important;
+    /* Define Auto Row size */
+
+    /*Define our columns */
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)) !important;
+  }
+}
+
+@media screen and (max-width: 1080px) {
+  .navbar-collapse {
+    z-index: 10;
+    background-color: #ffffff00 !important;
+  }
+}

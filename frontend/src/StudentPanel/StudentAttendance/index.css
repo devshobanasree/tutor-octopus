@@ -1,0 +1,57 @@
+/* Attendance.css */
+
+/* Ensuring the cards are responsive and evenly spaced */
+.card {
+    text-align: center;
+    padding: 20px;
+    border-radius: 10px;
+  }
+  
+  /* Adjusting text inside the table */
+  .table td {
+    font-size: 16px;
+    text-align: center;
+  }
+  
+  /* Responsive table container */
+  .table-responsive {
+    overflow-x: auto;
+  }
+  
+  /* Dropdown alignment */
+  .dropdown {
+    display: flex;
+    justify-content: flex-end;
+  }
+  
+  /* Chart container to prevent overflow */
+  .chart-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+    max-width: 100%;
+  }
+  
+  /* Making sure the pie chart scales properly */
+  canvas {
+    max-width: 100%;
+    height: auto !important;
+  }
+  
+  /* Responsive Grid Adjustments */
+  @media (max-width: 768px) {
+    .card {
+      margin-bottom: 15px;
+    }
+  
+    .dropdown {
+      justify-content: center;
+      margin-bottom: 10px;
+    }
+  
+    .table td {
+      font-size: 14px;
+    }
+  }
+  

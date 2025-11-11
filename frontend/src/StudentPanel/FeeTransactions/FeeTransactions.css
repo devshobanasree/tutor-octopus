@@ -1,0 +1,7 @@
+thead th{
+    text-align: left;
+}
+
+table thead tr th, table tbody tr td {
+    text-align: left !important;
+}

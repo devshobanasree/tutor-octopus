@@ -1,0 +1,24 @@
+.sideNav{
+    overflow-y: auto;
+}
+
+.sidenavWidth{
+  width:21%;  
+}
+
+.mainDashboard{
+    height: calc(100vh - 98px);
+    margin-top: 98px;
+  overflow-y: hidden;
+  width: 71%;
+}
+
+.sideNav::-webkit-scrollbar {
+    display: none;
+  }
+
+  @media (min-width: 769px) {
+    .mdblo {
+        display: block !important;
+    }
+}

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20">
+  <g id="delet" transform="translate(-1114.991 -279.991)">
+    <g id="view" transform="translate(1114.991 279.991)">
+      <g id="Ellipse_3" data-name="Ellipse 3" fill="rgba(186,191,202,0.05)" stroke="#e82a2f" stroke-width="1">
+        <circle cx="10" cy="10" r="10" stroke="none"/>
+        <circle cx="10" cy="10" r="9.5" fill="none"/>
+      </g>
+      <g id="eye" transform="translate(0.314 0.314)">
+        <path id="Path_40" data-name="Path 40" d="M0,0H19.371V19.371H0Z" fill="none"/>
+      </g>
+    </g>
+    <g id="trash" transform="translate(1073.311 285.155)">
+      <path id="Path_28001" data-name="Path 28001" d="M55.055,1.2H53.4V.9a.9.9,0,0,0-.9-.9H51.3a.9.9,0,0,0-.9.9v.3H48.751A.751.751,0,0,0,48,1.951v.6a.3.3,0,0,0,.3.3h7.205a.3.3,0,0,0,.3-.3v-.6A.751.751,0,0,0,55.055,1.2ZM51,.9a.3.3,0,0,1,.3-.3h1.2a.3.3,0,0,1,.3.3v.3H51Z" transform="translate(0)" fill="#e82a2f"/>
+      <path id="Path_28002" data-name="Path 28002" d="M73.458,184a.094.094,0,0,0-.094.1l.248,5.2a.9.9,0,0,0,.9.858h4.559a.9.9,0,0,0,.9-.858l.248-5.2a.094.094,0,0,0-.094-.1Zm4.534.751a.3.3,0,0,1,.6,0v3.9a.3.3,0,0,1-.6,0Zm-1.5,0a.3.3,0,1,1,.6,0v3.9a.3.3,0,0,1-.6,0Zm-1.5,0a.3.3,0,1,1,.6,0v3.9a.3.3,0,0,1-.6,0Z" transform="translate(-24.888 -180.548)" fill="#e82a2f"/>
+    </g>
+  </g>
+</svg>

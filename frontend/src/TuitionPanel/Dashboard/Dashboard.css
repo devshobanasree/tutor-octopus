@@ -1,0 +1,91 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.dashboard {
+  min-height: 100vh;
+  background-color: #f4f4f9;
+  padding: 20px;
+  text-align: center;
+}
+
+.dashboard-title {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.dashboard-columns {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.cardDash {
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: left;
+  background-color: #fff;
+  transition: transform 0.3s ease;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cardDash:hover {
+  transform: translateY(-5px);
+}
+
+.card-icon {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.card-details {
+  display: flex;
+  flex-direction: column;
+}
+
+.card-title {
+  font-size: 1rem;
+  font-weight: bold;
+  color: #555;
+  margin-bottom: 5px;
+}
+
+.card-value {
+  font-size: 2.25rem;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Card Colors */
+.card-blue {
+  border-left: 5px solid #007bff;
+}
+
+.card-green {
+  border-left: 5px solid #28a745;
+}
+
+.card-yellow {
+  border-left: 5px solid #ffc107;
+}
+
+.card-red {
+  border-left: 5px solid #dc3545;
+}
+
+.card-purple {
+  border-left: 5px solid #6f42c1;
+}
+
+/* Media Query for 2 cards per row */
+@media (min-width: 576px) {
+  .dashboard-columns {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

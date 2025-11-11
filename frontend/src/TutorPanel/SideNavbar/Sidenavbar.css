@@ -1,0 +1,181 @@
+.back{
+    background-color: #0a4798;
+}
+
+
+
+
+
+
+
+.sideNavBlock {
+    padding: 12px 35px;
+    column-gap: 18px;
+    /* border-bottom: 1px solid white; */
+  }
+  .sideNavBlock p {
+    margin-bottom: 0;
+    font-size: 16px;
+    line-height: 17px;
+    color: #ffffff;
+    /* font-weight: 500; */
+  }
+  
+  .active,
+  .sideNavBlock:hover,
+  .sideNavBlockSubMenu:hover {
+    background-color: #0a4798;
+    cursor: pointer;
+  }
+  /* .active p,
+  .sideNavBlock:hover p,
+  .sideNavBlockSubMenu:hover {
+    color: #ffffff;
+  } */
+  /* .active img,
+  .sideNavBlock:hover img,
+  .sideNavBlock:hover + .arrowImageWrap img,
+  .active + .arrowImageWrap img {
+    filter: brightness(var(--value, 5));
+  } */
+  .sideNavBlock:hover,
+  .sideNavBlockSubMenu:hover {
+    cursor: pointer;
+  }
+  .sideNavBlock img {
+    width: 34px;
+  }
+
+  .sideNavBlock img {
+    width: 34px;
+  }
+  .logoimgy1 {
+    width: 34px;
+  }
+  .subMenuDownArrow {
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    /* height: 12px; */
+    width: 12px !important;
+    height: 12px !important;
+    /* margin-left: 20px; */
+  }
+  .subMenuArrowUp {
+    transform: rotate(180deg);
+  }
+  .sideNavBlockSubMenu {
+    font-size: 12px;
+    font-weight: 500 !important;
+    margin-left: 35px;
+    padding: 7px 7px 7px 45px;
+    text-align: start;
+    border-radius: 4px;
+    margin-bottom: 7px;
+  }
+  .arrowImageWrap {
+    /* width: 40px; */
+    cursor: pointer;
+  }
+  
+  /* .partsShortageWrap {
+      position: fixed;
+      width: 100%;
+      height: 100%;
+      left: 0;
+      background-color: #00000099;
+      top: 0;
+      z-index: 9999;
+    } */
+  /* .partsShortage {
+        width: 46%;
+        background: #ffffff;
+        box-shadow: 0px 3px 10px #00000029;
+        border-radius: 4px;
+        padding: 42px;
+        position: absolute;
+        top: 40%;
+        left: 50%;
+        transform: translate(-50%,-50%);
+      } */
+  
+  /* .partsShortage h2 {
+        padding-bottom: 37px;
+        text-align: center;
+        font-weight: bold;
+        font-size: 24px;
+        line-height: 18px;
+        letter-spacing: 0px;
+        color: #000000;
+      } */
+       .NavbarHead{
+        color: #fff !important;
+       }
+       .NavbarHead:hover{
+        background-color: transparent;
+       }
+  .unitBuyer {
+    text-align: center;
+    column-gap: 50px;
+  }
+  
+  .unitProduction,
+  .BuyerView {
+    width: 147px;
+    height: 147px;
+    background: #f8f8f8 0% 0% no-repeat padding-box;
+    border: 1px solid #c4ccd6;
+    border-radius: 3px;
+    opacity: 1;
+    cursor: pointer;
+  }
+  
+  .unitImage,
+  .buyerImage {
+    margin: 25px auto;
+    align-items: center;
+  }
+  .partIconImage {
+    margin: 35px auto;
+    align-items: center;
+    width: 75px;
+    height: 75px;
+  }
+  
+  .unitBuyer h4 {
+    text-align: center;
+    font-size: 24px;
+    color: #000000;
+    margin-top: 22px;
+    font-weight: normal;
+  }
+  .closeIconDiv {
+    position: absolute;
+    right: 30px;
+    top: 20px;
+  }
+  .closeicon {
+    cursor: pointer;
+  }
+  @media (max-width: 1024px) {
+    .sideNavBlock {
+      padding: 18px 12px;
+      column-gap: 10px;
+    }
+    .partsShortage {
+      width: 60%;
+    }
+    .sideNavBlockSubMenu {
+      margin-left: 10px;
+      padding: 7px 7px 7px 30px;
+      text-align: start;
+    }
+  }
+  
+  @media (max-width: 767px) {
+    .sideNavMain {
+      height: calc(100vh - 150px);
+      overflow-y: auto;
+    }
+  }
+  
